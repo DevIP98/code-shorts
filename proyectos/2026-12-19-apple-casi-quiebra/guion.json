@@ -1,0 +1,79 @@
+{
+  "titulo": "Parte 2: Cómo Microsoft salvó a Apple de la quiebra",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "Apple estuvo a 90 días de quedarse sin un dólar, y la salvó su peor enemigo: Microsoft.",
+      "dicho": "Apple estuvo a noventa días de quedarse sin un dólar, y la salvó su peor enemigo: Microsoft.",
+      "clave": "enemigo",
+      "hook": true
+    },
+    {
+      "texto": "Hoy vale miles de millones, pero antes de crear el iPhone estuvo a punto de desaparecer.",
+      "clave": "desaparecer",
+      "hook": true
+    },
+    {
+      "texto": "¿Por qué su mayor rival decidió salvarle la vida?",
+      "clave": "salvarle",
+      "hook": true
+    },
+    {
+      "texto": "Apple perdía más de mil millones de dólares al año y vendía decenas de computadoras casi iguales con nombres imposibles.",
+      "clave": "imposibles"
+    },
+    {
+      "texto": "Ni sus propios empleados sabían qué modelo recomendarle a un cliente en la tienda.",
+      "clave": "recomendarle"
+    },
+    {
+      "texto": "Entonces volvió Steve Jobs, subió a un escenario y soltó una bomba que nadie esperaba.",
+      "clave": "bomba"
+    },
+    {
+      "texto": "En la pantalla gigante apareció Bill Gates: Microsoft iba a invertir 150 millones de dólares en Apple.",
+      "dicho": "En la pantalla gigante apareció Bill Gates: Microsoft iba a invertir ciento cincuenta millones de dólares en Apple.",
+      "clave": "150"
+    },
+    {
+      "texto": "El público empezó a abuchear, pero la jugada era genial para los dos.",
+      "clave": "abuchear"
+    },
+    {
+      "texto": "Apple consiguió oxígeno inmediato y aseguró Microsoft Office en sus computadoras durante cinco años.",
+      "clave": "oxígeno"
+    },
+    {
+      "texto": "Y Microsoft evitó que el gobierno la acusara de monopolio si Apple desaparecía.",
+      "clave": "monopolio"
+    },
+    {
+      "texto": "Con ese respiro, Jobs aplicó una regla brutal de psicología del consumo: simplicidad radical.",
+      "clave": "simplicidad"
+    },
+    {
+      "texto": "Eliminó el 70 por ciento de los productos y dibujó una cuadrícula de solo cuatro opciones en una pizarra.",
+      "dicho": "Eliminó el setenta por ciento de los productos y dibujó una cuadrícula de solo cuatro opciones en una pizarra.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "Consumo o profesional, escritorio o portátil: nada más.",
+      "clave": "nada"
+    },
+    {
+      "texto": "Cuando quitas la fricción mental, el cliente confía rápido; y un año después, la iMac de colores volvió a poner a Apple en ganancias.",
+      "dicho": "Cuando quitas la fricción mental, el cliente confía rápido; y un año después, la ai mac de colores volvió a poner a Apple en ganancias.",
+      "clave": "ganancias"
+    },
+    {
+      "texto": "Y si crees que pedirle ayuda a tu rival es arriesgado, espera a ver la pizzería que se salvó diciendo en televisión que su pizza sabía a cartón: eso va en la parte 3.",
+      "dicho": "Y si crees que pedirle ayuda a tu rival es arriesgado, espera a ver la pizzería que se salvó diciendo en televisión que su pizza sabía a cartón: eso va en la parte tres.",
+      "clave": "cartón"
+    },
+    {
+      "texto": "Envíaselo a ese amigo que siempre dice que va a emprender algún día.",
+      "clave": "emprender"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "titulo": "Parte 1: Cómo se salvó LEGO de la quiebra",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "LEGO estuvo a meses de quebrar, y se salvó quitando la mitad de sus piezas.",
+      "clave": "quebrar",
+      "hook": true
+    },
+    {
+      "texto": "Todos creen que para vender más hay que sacar más productos… pero a LEGO casi lo mata.",
+      "clave": "mata",
+      "hook": true
+    },
+    {
+      "texto": "¿Cómo es posible que vender menos lo salvara?",
+      "clave": "menos",
+      "hook": true
+    },
+    {
+      "texto": "Por miedo a los videojuegos, LEGO entró en pánico y empezó a hacer de todo.",
+      "clave": "pánico"
+    },
+    {
+      "texto": "Sacó ropa, relojes, parques de diversiones y hasta muñecos que ni siquiera parecían LEGO.",
+      "clave": "muñecos"
+    },
+    {
+      "texto": "Sus piezas distintas se dispararon a más de 13,000, muchas usadas una sola vez.",
+      "dicho": "Sus piezas distintas se dispararon a más de trece mil, muchas usadas una sola vez.",
+      "clave": "13,000"
+    },
+    {
+      "texto": "Cada molde nuevo costaba una fortuna en fábricas y bodegas, y la empresa empezó a desangrarse.",
+      "clave": "fortuna"
+    },
+    {
+      "texto": "La deuda llegó a 800 millones de dólares y perdían un millón cada día.",
+      "dicho": "La deuda llegó a ochocientos millones de dólares y perdían un millón cada día.",
+      "clave": "800"
+    },
+    {
+      "texto": "Pero había otro problema de psicología del consumo: en la tienda, tantas cajas confundían al comprador.",
+      "clave": "confundían"
+    },
+    {
+      "texto": "Es como un menú de restaurante de diez páginas: cuando tu cerebro ve demasiadas opciones, se bloquea y no compra nada.",
+      "clave": "bloquea"
+    },
+    {
+      "texto": "Cuando una marca intenta vender de todo, la gente deja de entender qué la hace especial.",
+      "clave": "especial"
+    },
+    {
+      "texto": "Entonces llegó un nuevo jefe de 35 años y dijo la verdad: estaban sobre una plataforma en llamas.",
+      "dicho": "Entonces llegó un nuevo jefe de treinta y cinco años y dijo la verdad: estaban sobre una plataforma en llamas.",
+      "clave": "llamas"
+    },
+    {
+      "texto": "Hizo lo impensable: cortó el catálogo a la mitad, vendió los parques y borró lo que sobraba.",
+      "clave": "mitad"
+    },
+    {
+      "texto": "Volvió a lo único que la gente amaba: el ladrillo simple, sumado a mundos gigantes como Star Wars.",
+      "clave": "ladrillo"
+    },
+    {
+      "texto": "En dos años volvió a ganar dinero, y hoy es la juguetera más grande del mundo.",
+      "clave": "grande"
+    },
+    {
+      "texto": "Pero hubo una marca aún más famosa que estuvo a 90 días de quedarse sin un dólar, y la salvó su peor enemigo: eso va en la parte 2.",
+      "dicho": "Pero hubo una marca aún más famosa que estuvo a noventa días de quedarse sin un dólar, y la salvó su peor enemigo: eso va en la parte dos.",
+      "clave": "enemigo"
+    },
+    {
+      "texto": "Envíaselo a ese amigo que siempre dice que va a emprender algún día.",
+      "clave": "emprender"
+    }
+  ]
+}

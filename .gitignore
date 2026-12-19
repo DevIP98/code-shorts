@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Claves privadas (nunca subir)
+.env
+.env.local
+.env.*.local
+PEGA-AQUI-TU-CLAVE-ELEVENLABS.txt
+
+# Temporales de render
+**/revisar/.render/
+.DS_Store
+Thumbs.db
+
+# Videos generados por el usuario (se mantienen solo los de ejemplo/)
+proyectos/**/*.mp4
+proyectos/**/*.mov
+proyectos/**/*.mkv
+proyectos/**/*.webm
+proyectos/**/*.avi
+salida/**/*.mp4
+salida/**/*.mov
+salida/**/*.mkv
+salida/**/*.webm
+salida/**/*.avi
